@@ -1,5 +1,38 @@
 {
-  "handle": "PENDING-BIND",
-  "order": {},
-  "receipt": {}
+  "handle": "northstar-perp-momentum-jfr5",
+  "order": {
+    "accepted_at": "2026-12-31T10:01:49.312495Z",
+    "agent_id": "agt_uucw3e7pp7lqdqz2av4mhg4uwu",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:oe2anqjtoesev5hsq2ufnktwumqhsl5zrw3nsliv",
+    "event_seq": 9575154,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_4jdnnxzagaufbqnx6luifand2m",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-31T10:01:49.312495Z"
+  },
+  "receipt": {
+    "agent_id": "agt_uucw3e7pp7lqdqz2av4mhg4uwu",
+    "body_hash": "fd04b1a7b73f1d2cb3ccfe6242df5ff28d55cf4c9d12b67dba4d7bdca9615738",
+    "client_order_id": "mf1:oe2anqjtoesev5hsq2ufnktwumqhsl5zrw3nsliv",
+    "commitment": "39027405078d382143a7cc59177a26f3b974172d2d2e640a1459213631a7e3f2",
+    "event_seq": 9575154,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_4jdnnxzagaufbqnx6luifand2m",
+    "seq": 1,
+    "server_time": "2026-12-31T10:01:49.312495Z",
+    "signature": "Vu5pmFgNGmgHEmIMUINaEgx4scpNDVXmadojnYwM32WJZcEtaoWrLI6EqUa9UtwTU1IqIGNZM9JrToYvZ3cJDw==",
+    "version": 1
+  }
 }
